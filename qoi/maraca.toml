@@ -1,0 +1,13 @@
+[seed]
+name = "qoi"
+version = "0.1.0"
+edition = "2026"
+kind = "lib"
+license = "GPL-3.0-only"
+repository = "https://github.com/jiayaoqijia/qoi-rattle"
+description = "QOI image encoder and decoder with machine-checked round-trip proofs in Rattle (port of qoi 0.4.1 slice API)."
+keywords = ["qoi", "image", "codec", "verified", "rattle"]
+
+[toolchain]
+rattle = "0.1.0"
+require_proved = true

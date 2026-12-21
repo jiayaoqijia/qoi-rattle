@@ -82,6 +82,14 @@ bazel run //tests/vector_test -- "$PWD/tests/vectors/in.bin" "$PWD/tests/vectors
 (cd tests/oracle && cargo run --release -- ../vectors/in.bin ../vectors/out.bin)
 ```
 
+Alternatively, `qoi` is also available via [Maraca](https://maraca.dev/#/seeds/qoi) (zero-Bazel native build with a prebuilt Rattle toolchain):
+
+```bash
+maraca add qoi
+# or verify locally inside qoi/:
+(cd qoi && maraca shake)
+```
+
 ## Formal verification
 
 The [contracts](qoi/src/lib.rt) refer to the [QOI model](qoi/specs/Lib.antt) written in AnTT.
